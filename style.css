@@ -1,0 +1,15 @@
+.card {
+  border: red 2px solid;
+  background-color: blue;
+  color: white;
+  width: 300px;
+  flex-direction: column;
+  display: flex;
+  padding: 4px 10px;
+}
+h3 {
+  text-align: center;
+}
+.papa-card {
+  display: flex;
+}
